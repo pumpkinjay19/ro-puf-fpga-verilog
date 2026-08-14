@@ -1,0 +1,39 @@
+# Quartus Prime auto-generated files
+db/
+incremental_db/
+output_files/
+simulation/
+qdb/
+dni/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jdi
+*.done
+*.jic
+*.map.rpt
+*.fit.rpt
+*.asm.rpt
+*.sta.rpt
+*.pow.rpt
+*.eda.rpt
+*.flow.rpt
+c5_pin_model_dump.txt
+PLLJ_PLLSPE_INFO.txt
+*.bak
+
+# Questa/ModelSim
+transcript
+vsim.wlf
+*.wlf
+work/
+rtl_work/
+libraries/
+
+# OS junk
+Thumbs.db
+.DS_Store
